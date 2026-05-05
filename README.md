@@ -1,58 +1,109 @@
-# 📜 README.md Klasik Elegan
+<div style="
+  width:100%;
+  min-height:400px;
+  background: linear-gradient(to bottom, #1a3a5a, #0b1b2b);
+  border: 2px solid #4aa3ff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #4aa3ff;
+  font-family: Tahoma, Arial, sans-serif;
+  position:relative;
+  padding-bottom:60px;
+">
 
-> Desain **sangat klasik**, rapi, bersih, dan elegan dengan Markdown + HTML dasar.
+  <!-- WINDOW -->
+  <div style="
+    margin:20px;
+    background:#0f2a44;
+    border:1px solid #4aa3ff;
+    border-radius:8px;
+    box-shadow: inset 0 0 10px #00ffcc;
+    padding:15px;
+  ">
 
----
+    <!-- TITLE BAR -->
+    <div style="
+      background: linear-gradient(to right, #4aa3ff, #00ffcc);
+      padding:6px;
+      border-radius:6px 6px 0 0;
+      color:#001a2b;
+      font-weight:bold;
+      text-shadow:0 0 5px #ffffff;
+    ">
+      🪟 My Computer - XP Neon System
+    </div>
 
-## ✨ Contoh Tampilan README Klasik
+    <!-- CONTENT -->
+    <div style="padding:15px; color:#bfffe0;">
 
-Berikut adalah template README.md klasik yang rapi dan elegan.
+      <h2 style="
+        margin:0;
+        color:#d6f0ff;
+        text-shadow:0 0 10px #4aa3ff;
+      ">
+        ⚡ WINDOWS XP NEON OS ⚡
+      </h2>
 
-### 1. Header Utama dengan Emoji Minimalis
+      <p style="text-shadow:0 0 8px #00ff99;">
+        System berjalan dalam mode desktop klasik dengan glow futuristik
+      </p>
 
-#Nama Proyek
+      <!-- LOADING BAR -->
+      <div style="
+        margin-top:15px;
+        width:100%;
+        height:10px;
+        background:#062033;
+        border:1px solid #4aa3ff;
+        border-radius:20px;
+        overflow:hidden;
+        box-shadow: inset 0 0 6px #00ffcc;
+      ">
+        <div style="
+          width:70%;
+          height:100%;
+          background: linear-gradient(to right, #00ffcc, #4aa3ff);
+          box-shadow: 0 0 10px #00ffcc;
+        "></div>
+      </div>
 
-> Deskripsi singkat yang elegan dan padat.
+    </div>
+  </div>
 
-![Badge](https://img.shields.io/badge/Version-1.0.0-blue?style=flat)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat)
-<!-- Gunakan HTML table untuk tampilan klasik yang rapi -->
+  <!-- TASKBAR -->
+  <div style="
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:45px;
+    background: linear-gradient(to right, #0b2a44, #123f66);
+    border-top:2px solid #4aa3ff;
+    display:flex;
+    align-items:center;
+    padding:0 10px;
+    box-shadow: 0 0 10px #00ffcc;
+  ">
 
-<table align="center">
-  <tr>
-    <td><strong><a href="#tentang-proyek">Tentang Proyek</a></strong></td>
-    <td><strong><a href="#fitur">Fitur</a></strong></td>
-    <td><strong><a href="#cara-penggunaan">Cara Penggunaan</a></strong></td>
-    <td><strong><a href="#instalasi">Instalasi</a></strong></td>
-  </tr>
-</table>
-## 📖 Tentang Proyek
+    <div style="
+      background:#00ffcc;
+      padding:5px 10px;
+      border-radius:4px;
+      font-weight:bold;
+      color:#001a2b;
+      box-shadow:0 0 10px #00ffcc;
+    ">
+      START
+    </div>
 
-Proyek ini dibuat dengan semangat klasik tahun 90-an namun tetap modern dan elegan.
+    <div style="
+      margin-left:10px;
+      color:#bfffe0;
+      text-shadow:0 0 5px #00ff99;
+      font-size:12px;
+    ">
+      XP Neon System Running...
+    </div>
 
----
+  </div>
 
-## ✨ Fitur
-
-- ✅ Desain **clean & minimal**
-- ✅ Kompatibel dengan semua device
-- ✅ Menggunakan HTML klasik
-- ✅ Typography yang elegan
-## 📊 Perbandingan
-
-| Fitur              | Klasik Elegan | Modern Fancy | Simple Biasa |
-|--------------------|---------------|--------------|--------------|
-| Tampilan           | ★★★★★         | ★★★          | ★★           |
-| Kecepatan Loading | ★★★★★         | ★★           | ★★★★         |
-| Elegansi           | ★★★★★         | ★★★★         | ★            |
-| Kemudahan Edit     | ★★★★★         | ★★★          | ★★★★★        |
-# Instalasi
-git clone https://github.com/username/proyek-anda.git
-cd proyek-anda
-npm install
----
-
-<div align="center">
-  <p><strong>Made with ❤️ &amp; Classic Style</strong></p>
-  <p>© 2026 Nama Anda • Semua hak cipta dilindungi dengan gaya klasik</p>
 </div>
